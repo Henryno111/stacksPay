@@ -1,0 +1,15 @@
+[network]
+name = "mainnet"
+
+# IMPORTANT: Replace this mnemonic with your own secure mnemonic for mainnet deployment
+# NEVER commit your real mainnet mnemonic to version control
+# Consider using environment variables or a secure key management system
+[accounts.deployer]
+# This is a placeholder - replace with your actual mainnet deployer mnemonic
+mnemonic = "YOUR_MAINNET_MNEMONIC_HERE_24_WORDS"
+balance = 0  # Balance will be determined by actual wallet
+
+# Add additional mainnet accounts as needed
+[accounts.wallet_1]
+mnemonic = "YOUR_WALLET_1_MNEMONIC_HERE_24_WORDS"
+balance = 0

@@ -1,0 +1,18 @@
+[network]
+name = "devnet"
+
+[accounts.deployer]
+mnemonic = "fetch outside black test wash cover just actual execute nice door want airport itself thought you inner claw bulb nut excess win climb more"
+balance = 100_000_000_000_000
+
+[accounts.wallet_1]
+mnemonic = "spoil sock coyote include verify comic jacket gain beauty tank flush victory illness edge arrow plunge seek hockey term code excess march elevator high"
+balance = 100_000_000_000_000
+
+[accounts.wallet_2]
+mnemonic = "hold drift tooth team unit loud online undo trim pitch paddle print wing black refuse board arctic south fault shrug deal cruise plunge spread"
+balance = 100_000_000_000_000
+
+[accounts.wallet_3]
+mnemonic = "flame loan rough phrase guide trim topic piece clerk kind scissors spread afford muscle grant doll plunge bike tray large arrive measure pilot decrease"
+balance = 100_000_000_000_000

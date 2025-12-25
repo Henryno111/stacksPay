@@ -1,0 +1,39 @@
+[project]
+name = "stackspay"
+description = "Decentralized subscription billing platform"
+authors = ["StacksPay Team"]
+telemetry = false
+cache_dir = "./.cache"
+requirements = []
+
+[contracts.subscription-manager]
+path = "contracts/subscription-manager.clar"
+clarity_version = 3
+epoch = 3.0
+
+[contracts.payment-processor]
+path = "contracts/payment-processor.clar"
+clarity_version = 3
+epoch = 3.0
+
+[contracts.plan-registry]
+path = "contracts/plan-registry.clar"
+clarity_version = 3
+epoch = 3.0
+
+[contracts.invoice-storage]
+path = "contracts/invoice-storage.clar"
+clarity_version = 3
+epoch = 3.0
+
+[contracts.escrow-manager]
+path = "contracts/escrow-manager.clar"
+clarity_version = 3
+epoch = 3.0
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl]
+costs_version = 3
+parser_version = 2
